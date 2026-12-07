@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NAINS PERFUME, the art of luxury fragrance. Shop refined eau de parfum for men and women: oud, woody, floral, oriental and fresh scents.">
+  <meta name="keywords" content="NAINS PERFUME, luxury perfume, men's fragrance, women's perfume, unisex scent, oud, eau de parfum">
+  <meta name="author" content="NAINS PERFUME">
+  <title>NAINS PERFUME | The Art of Luxury Fragrance</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div id="preloader" role="status" aria-label="Loading NAINS PERFUME">
+    <div class="loader-ring"></div>
+    <p class="loader-brand">NAINS PERFUME</p>
+    <p class="loader-tag">The Art of Luxury Fragrance</p>
+    <div class="loader-line"><span></span></div>
+  </div>
+
+  <header>
+    <nav class="navbar navbar-expand-xl navbar-dark fixed-top brand-surface" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand" href="#home">NAINS <span>PERFUME</span></a>
+        <div class="d-flex align-items-center gap-2 order-xl-3">
+          <button type="button" class="cart-toggle" data-bs-toggle="offcanvas" data-bs-target="#cartPanel" aria-controls="cartPanel" aria-label="Open shopping cart">
+            <i class="bi bi-bag" aria-hidden="true"></i>
+            <span id="cartCount" class="cart-count">0</span>
+          </button>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+        </div>
+        <div class="collapse navbar-collapse justify-content-center order-xl-2" id="mainNav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#shop">Shop</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#men" role="button" data-bs-toggle="dropdown" aria-expanded="false">Men</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item category-link" href="#men" data-target="men" data-filter="all">All Men's Fragrances</a></li>
+              <li><a class="dropdown-item category-link" href="#men" data-target="men" data-filter="woody">Woody</a></li>
+              <li><a class="dropdown-item category-link" href="#men" data-target="men" data-filter="fresh">Fresh</a></li>
+              <li><a class="dropdown-item category-link" href="#men" data-target="men" data-filter="oud">Oud</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#women" role="button" data-bs-toggle="dropdown" aria-expanded="false">Women</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item category-link" href="#women" data-target="women" data-filter="all">All Women's Fragrances</a></li>
+              <li><a class="dropdown-item category-link" href="#women" data-target="women" data-filter="floral">Floral</a></li>
+              <li><a class="dropdown-item category-link" href="#women" data-target="women" data-filter="oriental">Oriental</a></li>
+              <li><a class="dropdown-item category-link" href="#women" data-target="women" data-filter="fresh">Fresh</a></li>
+            </ul>
+          </li>
+            <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <video id="heroVideo" class="hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+        <source src="https://videos.pexels.com/video-files/33233537/14160347_2560_1440_25fps.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="kicker">The Art of Luxury Fragrance</p>
+        <h1>NAINS PERFUME</h1>
+        <p class="hero-headline">A presence that stays after you leave.</p>
+        <p class="hero-text">Refined unisex, men's and women's eau de parfum, composed with rich notes and presented with quiet elegance.</p>
+        <div class="d-flex flex-wrap justify-content-center gap-3">
+          <a href="#shop" class="btn btn-gold btn-lg">Shop Now</a>
+          <a href="#about" class="btn btn-ghost btn-lg">Our Story</a>
+        </div>
+      </div>
+      <button type="button" id="videoToggle" class="video-toggle" aria-label="Pause background video"><i class="bi bi-pause-fill" aria-hidden="true"></i></button>
+    </section>
+
+    <section id="shop" class="section">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker">Signature Line</p>
+          <h2>Featured Products</h2>
+          <p>Unisex compositions that define the house.</p>
+        </header>
+        <div class="row g-4">
+          <div class="col-12 col-sm-6 col-lg-3 product-item" data-category="signature">
+            <article class="product-card">
+              <div class="product-media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%22.5%22%20cy%3D%22.4%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23eee2c9%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23a67c35%22/%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%23a67c35%22%20stop-opacity%3D%22.65%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23a67c35%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237d6130%22/%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23f1dcaa%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238f713b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22440%22%20fill%3D%22url%28%23b%29%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22382%22%20rx%3D%22125%22%20ry%3D%2212%22%20opacity%3D%22.16%22/%3E%3Crect%20x%3D%22178%22%20y%3D%22118%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2262%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cg%20fill%3D%22url%28%23l%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-opacity%3D%22.7%22%3E%3Cpath%20d%3D%22M115%20370V225a85%2085%200%200%201%20170%200v145z%22/%3E%3C/g%3E%3Crect%20x%3D%22150%22%20y%3D%22232%22%20width%3D%22100%22%20height%3D%2270%22%20fill%3D%22%23fbf8f1%22/%3E%3Crect%20x%3D%22155%22%20y%3D%22237%22%20width%3D%2290%22%20height%3D%2260%22%20fill%3D%22none%22%20stroke%3D%22%23b08d4f%22/%3E%3Cg%20font-family%3D%22Arial%22%20text-anchor%3D%22middle%22%20fill%3D%22%230e231f%22%3E%3Ctext%20x%3D%22200%22%20y%3D%22264%22%20font-size%3D%2217%22%20letter-spacing%3D%224%22%3ENAINS%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22283%22%20font-size%3D%227%22%20letter-spacing%3D%221%22%3ENAINS%20SIGNATURE%3C/text%3E%3C/g%3E%3C/svg%3E" alt="Nains Signature eau de parfum bottle by NAINS PERFUME" width="400" height="440" loading="lazy"></div>
+              <div class="product-body">
+                <p class="product-type">Unisex</p>
+                <h3 class="product-name">Nains Signature</h3>
+                <p class="product-desc">Our house blend of iris, amber and sandalwood.</p>
+                <div class="product-foot">
+                  <span class="product-price">Rs. 17,500</span>
+                  <button type="button" class="btn btn-ink add-to-cart" data-id="signature" data-name="Nains Signature" data-price="17500"><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 product-item" data-category="signature">
+            <article class="product-card">
+              <div class="product-media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%22.5%22%20cy%3D%22.4%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ece7de%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23bcae98%22/%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%23bcae98%22%20stop-opacity%3D%22.65%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23bcae98%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237d6130%22/%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23f1dcaa%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238f713b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22440%22%20fill%3D%22url%28%23b%29%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22382%22%20rx%3D%22125%22%20ry%3D%2212%22%20opacity%3D%22.16%22/%3E%3Crect%20x%3D%22178%22%20y%3D%22108%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2252%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cg%20fill%3D%22url%28%23l%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-opacity%3D%22.7%22%3E%3Crect%20x%3D%22135%22%20y%3D%22130%22%20width%3D%22130%22%20height%3D%22245%22%20rx%3D%2230%22/%3E%3C/g%3E%3Crect%20x%3D%22150%22%20y%3D%22232%22%20width%3D%22100%22%20height%3D%2270%22%20fill%3D%22%23fbf8f1%22/%3E%3Crect%20x%3D%22155%22%20y%3D%22237%22%20width%3D%2290%22%20height%3D%2260%22%20fill%3D%22none%22%20stroke%3D%22%23b08d4f%22/%3E%3Cg%20font-family%3D%22Arial%22%20text-anchor%3D%22middle%22%20fill%3D%22%230e231f%22%3E%3Ctext%20x%3D%22200%22%20y%3D%22264%22%20font-size%3D%2217%22%20letter-spacing%3D%224%22%3ENAINS%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22283%22%20font-size%3D%227%22%20letter-spacing%3D%221%22%3EBLANC%20MUSK%3C/text%3E%3C/g%3E%3C/svg%3E" alt="Blanc Musk eau de parfum bottle by NAINS PERFUME" width="400" height="440" loading="lazy"></div>
+              <div class="product-body">
+                <p class="product-type">Unisex</p>
+                <h3 class="product-name">Blanc Musk</h3>
+                <p class="product-desc">Clean musk, cotton flower and pale woods.</p>
+                <div class="product-foot">
+                  <span class="product-price">Rs. 12,200</span>
+                  <button type="button" class="btn btn-ink add-to-cart" data-id="musk" data-name="Blanc Musk" data-price="12200"><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 product-item" data-category="signature">
+            <article class="product-card">
+              <div class="product-media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%22.5%22%20cy%3D%22.4%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23efd3c4%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23a23c1e%22/%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%23a23c1e%22%20stop-opacity%3D%22.65%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23a23c1e%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237d6130%22/%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23f1dcaa%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238f713b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22440%22%20fill%3D%22url%28%23b%29%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22382%22%20rx%3D%22125%22%20ry%3D%2212%22%20opacity%3D%22.16%22/%3E%3Crect%20x%3D%22178%22%20y%3D%22132%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2276%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cg%20fill%3D%22url%28%23l%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-opacity%3D%22.7%22%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22262%22%20r%3D%22112%22/%3E%3C/g%3E%3Crect%20x%3D%22150%22%20y%3D%22232%22%20width%3D%22100%22%20height%3D%2270%22%20fill%3D%22%23fbf8f1%22/%3E%3Crect%20x%3D%22155%22%20y%3D%22237%22%20width%3D%2290%22%20height%3D%2260%22%20fill%3D%22none%22%20stroke%3D%22%23b08d4f%22/%3E%3Cg%20font-family%3D%22Arial%22%20text-anchor%3D%22middle%22%20fill%3D%22%230e231f%22%3E%3Ctext%20x%3D%22200%22%20y%3D%22264%22%20font-size%3D%2217%22%20letter-spacing%3D%224%22%3ENAINS%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22283%22%20font-size%3D%227%22%20letter-spacing%3D%221%22%3ESAFFRON%20DUSK%3C/text%3E%3C/g%3E%3C/svg%3E" alt="Saffron Dusk eau de parfum bottle by NAINS PERFUME" width="400" height="440" loading="lazy"></div>
+              <div class="product-body">
+                <p class="product-type">Unisex</p>
+                <h3 class="product-name">Saffron Dusk</h3>
+                <p class="product-desc">Saffron, rose and smoky oud.</p>
+                <div class="product-foot">
+                  <span class="product-price">Rs. 18,200</span>
+                  <button type="button" class="btn btn-ink add-to-cart" data-id="saffron" data-name="Saffron Dusk" data-price="18200"><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 product-item" data-category="signature">
+            <article class="product-card">
+              <div class="product-media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%22.5%22%20cy%3D%22.4%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23dce0cf%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%234d5a33%22/%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%234d5a33%22%20stop-opacity%3D%22.65%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%234d5a33%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237d6130%22/%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23f1dcaa%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238f713b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22440%22%20fill%3D%22url%28%23b%29%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22382%22%20rx%3D%22125%22%20ry%3D%2212%22%20opacity%3D%22.16%22/%3E%3Crect%20x%3D%22178%22%20y%3D%22128%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2272%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cg%20fill%3D%22url%28%23l%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-opacity%3D%22.7%22%3E%3Crect%20x%3D%22110%22%20y%3D%22150%22%20width%3D%22180%22%20height%3D%22220%22%20rx%3D%2214%22/%3E%3C/g%3E%3Crect%20x%3D%22150%22%20y%3D%22232%22%20width%3D%22100%22%20height%3D%2270%22%20fill%3D%22%23fbf8f1%22/%3E%3Crect%20x%3D%22155%22%20y%3D%22237%22%20width%3D%2290%22%20height%3D%2260%22%20fill%3D%22none%22%20stroke%3D%22%23b08d4f%22/%3E%3Cg%20font-family%3D%22Arial%22%20text-anchor%3D%22middle%22%20fill%3D%22%230e231f%22%3E%3Ctext%20x%3D%22200%22%20y%3D%22264%22%20font-size%3D%2217%22%20letter-spacing%3D%224%22%3ENAINS%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22283%22%20font-size%3D%227%22%20letter-spacing%3D%221%22%3EFIG%20ATELIER%3C/text%3E%3C/g%3E%3C/svg%3E" alt="Fig Atelier eau de parfum bottle by NAINS PERFUME" width="400" height="440" loading="lazy"></div>
+              <div class="product-body">
+                <p class="product-type">Unisex</p>
+                <h3 class="product-name">Fig Atelier</h3>
+                <p class="product-desc">Ripe fig, green leaves and creamy cedar.</p>
+                <div class="product-foot">
+                  <span class="product-price">Rs. 13,200</span>
+                  <button type="button" class="btn btn-ink add-to-cart" data-id="fig" data-name="Fig Atelier" data-price="13200"><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="best-sellers" class="section section-tint">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker">Most Loved</p>
+          <h2>Best Sellers</h2>
+          <p>The fragrances to discover first.</p>
+        </header>
+        <div class="row g-4 grid-four">
+          <div class="col-12 col-sm-6 col-lg-3 product-item" data-category="oud">
+            <article class="product-card">
+              <div class="product-media"><span class="product-badge">Best Seller</span><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%22.5%22%20cy%3D%22.4%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23d8c6bb%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%232a1712%22/%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%232a1712%22%20stop-opacity%3D%22.65%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%232a1712%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237d6130%22/%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23f1dcaa%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238f713b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22440%22%20fill%3D%22url%28%23b%29%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22382%22%20rx%3D%22125%22%20ry%3D%2212%22%20opacity%3D%22.16%22/%3E%3Crect%20x%3D%22178%22%20y%3D%22118%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2262%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cg%20fill%3D%22url%28%23l%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-opacity%3D%22.7%22%3E%3Cpath%20d%3D%22M115%20370V225a85%2085%200%200%201%20170%200v145z%22/%3E%3C/g%3E%3Crect%20x%3D%22150%22%20y%3D%22232%22%20width%3D%22100%22%20height%3D%2270%22%20fill%3D%22%23fbf8f1%22/%3E%3Crect%20x%3D%22155%22%20y%3D%22237%22%20width%3D%2290%22%20height%3D%2260%22%20fill%3D%22none%22%20stroke%3D%22%23b08d4f%22/%3E%3Cg%20font-family%3D%22Arial%22%20text-anchor%3D%22middle%22%20fill%3D%22%230e231f%22%3E%3Ctext%20x%3D%22200%22%20y%3D%22264%22%20font-size%3D%2217%22%20letter-spacing%3D%224%22%3ENAINS%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22283%22%20font-size%3D%227%22%20letter-spacing%3D%221%22%3EROYAL%20OUD%3C/text%3E%3C/g%3E%3C/svg%3E" alt="Royal Oud eau de parfum bottle by NAINS PERFUME" width="400" height="440" loading="lazy"></div>
+              <div class="product-body">
+                <p class="product-type">For Him &middot; Oud</p>
+                <h3 class="product-name">Royal Oud</h3>
+                <p class="product-desc">Deep oud, saffron and smoked resin.</p>
+                <div class="product-foot">
+                  <span class="product-price">Rs. 19,500</span>
+                  <button type="button" class="btn btn-ink add-to-cart" data-id="royal" data-name="Royal Oud" data-price="19500"><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 product-item" data-category="floral">
+            <article class="product-card">
+              <div class="product-media"><span class="product-badge">Best Seller</span><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%22.5%22%20cy%3D%22.4%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f0d9d9%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23b4546a%22/%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%23b4546a%22%20stop-opacity%3D%22.65%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23b4546a%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237d6130%22/%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23f1dcaa%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238f713b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22440%22%20fill%3D%22url%28%23b%29%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22382%22%20rx%3D%22125%22%20ry%3D%2212%22%20opacity%3D%22.16%22/%3E%3Crect%20x%3D%22178%22%20y%3D%22132%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2276%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cg%20fill%3D%22url%28%23l%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-opacity%3D%22.7%22%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22262%22%20r%3D%22112%22/%3E%3C/g%3E%3Crect%20x%3D%22150%22%20y%3D%22232%22%20width%3D%22100%22%20height%3D%2270%22%20fill%3D%22%23fbf8f1%22/%3E%3Crect%20x%3D%22155%22%20y%3D%22237%22%20width%3D%2290%22%20height%3D%2260%22%20fill%3D%22none%22%20stroke%3D%22%23b08d4f%22/%3E%3Cg%20font-family%3D%22Arial%22%20text-anchor%3D%22middle%22%20fill%3D%22%230e231f%22%3E%3Ctext%20x%3D%22200%22%20y%3D%22264%22%20font-size%3D%2217%22%20letter-spacing%3D%224%22%3ENAINS%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22283%22%20font-size%3D%227%22%20letter-spacing%3D%221%22%3EROSE%20ABSOLUE%3C/text%3E%3C/g%3E%3C/svg%3E" alt="Rose Absolue eau de parfum bottle by NAINS PERFUME" width="400" height="440" loading="lazy"></div>
+              <div class="product-body">
+                <p class="product-type">For Her &middot; Floral</p>
+                <h3 class="product-name">Rose Absolue</h3>
+                <p class="product-desc">Damask rose, peony and velvet musk.</p>
+                <div class="product-foot">
+                  <span class="product-price">Rs. 13,500</span>
+                  <button type="button" class="btn btn-ink add-to-cart" data-id="rose" data-name="Rose Absolue" data-price="13500"><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 product-item" data-category="woody">
+            <article class="product-card">
+              <div class="product-media"><span class="product-badge">Best Seller</span><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%22.5%22%20cy%3D%22.4%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23d9cfc0%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%233a2b1f%22/%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%233a2b1f%22%20stop-opacity%3D%22.65%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%233a2b1f%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237d6130%22/%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23f1dcaa%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238f713b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22440%22%20fill%3D%22url%28%23b%29%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22382%22%20rx%3D%22125%22%20ry%3D%2212%22%20opacity%3D%22.16%22/%3E%3Crect%20x%3D%22178%22%20y%3D%22128%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2272%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cg%20fill%3D%22url%28%23l%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-opacity%3D%22.7%22%3E%3Crect%20x%3D%22110%22%20y%3D%22150%22%20width%3D%22180%22%20height%3D%22220%22%20rx%3D%2214%22/%3E%3C/g%3E%3Crect%20x%3D%22150%22%20y%3D%22232%22%20width%3D%22100%22%20height%3D%2270%22%20fill%3D%22%23fbf8f1%22/%3E%3Crect%20x%3D%22155%22%20y%3D%22237%22%20width%3D%2290%22%20height%3D%2260%22%20fill%3D%22none%22%20stroke%3D%22%23b08d4f%22/%3E%3Cg%20font-family%3D%22Arial%22%20text-anchor%3D%22middle%22%20fill%3D%22%230e231f%22%3E%3Ctext%20x%3D%22200%22%20y%3D%22264%22%20font-size%3D%2217%22%20letter-spacing%3D%224%22%3ENAINS%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22283%22%20font-size%3D%227%22%20letter-spacing%3D%221%22%3ENOIR%20CEDAR%3C/text%3E%3C/g%3E%3C/svg%3E" alt="Noir Cedar eau de parfum bottle by NAINS PERFUME" width="400" height="440" loading="lazy"></div>
+              <div class="product-body">
+                <p class="product-type">For Him &middot; Woody</p>
+                <h3 class="product-name">Noir Cedar</h3>
+                <p class="product-desc">Cedarwood, black pepper and vetiver with a dry amber finish.</p>
+                <div class="product-foot">
+                  <span class="product-price">Rs. 14,500</span>
+                  <button type="button" class="btn btn-ink add-to-cart" data-id="noir" data-name="Noir Cedar" data-price="14500"><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 product-item" data-category="oriental">
+            <article class="product-card">
+              <div class="product-media"><span class="product-badge">Best Seller</span><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%22.5%22%20cy%3D%22.4%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23efd8c0%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%239c4f1d%22/%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%239c4f1d%22%20stop-opacity%3D%22.65%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%239c4f1d%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237d6130%22/%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23f1dcaa%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238f713b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22440%22%20fill%3D%22url%28%23b%29%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22382%22%20rx%3D%22125%22%20ry%3D%2212%22%20opacity%3D%22.16%22/%3E%3Crect%20x%3D%22178%22%20y%3D%22128%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2272%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cg%20fill%3D%22url%28%23l%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-opacity%3D%22.7%22%3E%3Crect%20x%3D%22110%22%20y%3D%22150%22%20width%3D%22180%22%20height%3D%22220%22%20rx%3D%2214%22/%3E%3C/g%3E%3Crect%20x%3D%22150%22%20y%3D%22232%22%20width%3D%22100%22%20height%3D%2270%22%20fill%3D%22%23fbf8f1%22/%3E%3Crect%20x%3D%22155%22%20y%3D%22237%22%20width%3D%2290%22%20height%3D%2260%22%20fill%3D%22none%22%20stroke%3D%22%23b08d4f%22/%3E%3Cg%20font-family%3D%22Arial%22%20text-anchor%3D%22middle%22%20fill%3D%22%230e231f%22%3E%3Ctext%20x%3D%22200%22%20y%3D%22264%22%20font-size%3D%2217%22%20letter-spacing%3D%224%22%3ENAINS%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22283%22%20font-size%3D%227%22%20letter-spacing%3D%221%22%3EAMBER%20SOIR%3C/text%3E%3C/g%3E%3C/svg%3E" alt="Amber Soir eau de parfum bottle by NAINS PERFUME" width="400" height="440" loading="lazy"></div>
+              <div class="product-body">
+                <p class="product-type">For Her &middot; Oriental</p>
+                <h3 class="product-name">Amber Soir</h3>
+                <p class="product-desc">Golden amber, plum and Madagascar vanilla.</p>
+                <div class="product-foot">
+                  <span class="product-price">Rs. 15,800</span>
+                  <button type="button" class="btn btn-ink add-to-cart" data-id="amber" data-name="Amber Soir" data-price="15800"><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="men" class="section">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker">Collection</p>
+          <h2>Men's Collection</h2>
+          <p>Woody depth, fresh energy and the richness of oud.</p>
+        </header>
+        <div class="filter-bar" role="group" aria-label="Men's Collection categories">
+          <button type="button" class="filter-btn active" data-target="men" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-target="men" data-filter="woody" aria-pressed="false">Woody</button>
+          <button type="button" class="filter-btn" data-target="men" data-filter="fresh" aria-pressed="false">Fresh</button>
+          <button type="button" class="filter-btn" data-target="men" data-filter="oud" aria-pressed="false">Oud</button>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 col-sm-6 col-lg-4 product-item" data-category="woody">
+            <article class="product-card">
+              <div class="product-media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%22.5%22%20cy%3D%22.4%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23d9cfc0%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%233a2b1f%22/%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%233a2b1f%22%20stop-opacity%3D%22.65%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%233a2b1f%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237d6130%22/%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23f1dcaa%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238f713b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22440%22%20fill%3D%22url%28%23b%29%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22382%22%20rx%3D%22125%22%20ry%3D%2212%22%20opacity%3D%22.16%22/%3E%3Crect%20x%3D%22178%22%20y%3D%22128%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2272%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cg%20fill%3D%22url%28%23l%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-opacity%3D%22.7%22%3E%3Crect%20x%3D%22110%22%20y%3D%22150%22%20width%3D%22180%22%20height%3D%22220%22%20rx%3D%2214%22/%3E%3C/g%3E%3Crect%20x%3D%22150%22%20y%3D%22232%22%20width%3D%22100%22%20height%3D%2270%22%20fill%3D%22%23fbf8f1%22/%3E%3Crect%20x%3D%22155%22%20y%3D%22237%22%20width%3D%2290%22%20height%3D%2260%22%20fill%3D%22none%22%20stroke%3D%22%23b08d4f%22/%3E%3Cg%20font-family%3D%22Arial%22%20text-anchor%3D%22middle%22%20fill%3D%22%230e231f%22%3E%3Ctext%20x%3D%22200%22%20y%3D%22264%22%20font-size%3D%2217%22%20letter-spacing%3D%224%22%3ENAINS%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22283%22%20font-size%3D%227%22%20letter-spacing%3D%221%22%3ENOIR%20CEDAR%3C/text%3E%3C/g%3E%3C/svg%3E" alt="Noir Cedar eau de parfum bottle by NAINS PERFUME" width="400" height="440" loading="lazy"></div>
+              <div class="product-body">
+                <p class="product-type">For Him &middot; Woody</p>
+                <h3 class="product-name">Noir Cedar</h3>
+                <p class="product-desc">Cedarwood, black pepper and vetiver with a dry amber finish.</p>
+                <div class="product-foot">
+                  <span class="product-price">Rs. 14,500</span>
+                  <button type="button" class="btn btn-ink add-to-cart" data-id="noir" data-name="Noir Cedar" data-price="14500"><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-4 product-item" data-category="woody">
+            <article class="product-card">
+              <div class="product-media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%22.5%22%20cy%3D%22.4%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ead8c6%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%238a4b25%22/%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%238a4b25%22%20stop-opacity%3D%22.65%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238a4b25%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237d6130%22/%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23f1dcaa%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238f713b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22440%22%20fill%3D%22url%28%23b%29%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22382%22%20rx%3D%22125%22%20ry%3D%2212%22%20opacity%3D%22.16%22/%3E%3Crect%20x%3D%22178%22%20y%3D%22108%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2252%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cg%20fill%3D%22url%28%23l%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-opacity%3D%22.7%22%3E%3Crect%20x%3D%22135%22%20y%3D%22130%22%20width%3D%22130%22%20height%3D%22245%22%20rx%3D%2230%22/%3E%3C/g%3E%3Crect%20x%3D%22150%22%20y%3D%22232%22%20width%3D%22100%22%20height%3D%2270%22%20fill%3D%22%23fbf8f1%22/%3E%3Crect%20x%3D%22155%22%20y%3D%22237%22%20width%3D%2290%22%20height%3D%2260%22%20fill%3D%22none%22%20stroke%3D%22%23b08d4f%22/%3E%3Cg%20font-family%3D%22Arial%22%20text-anchor%3D%22middle%22%20fill%3D%22%230e231f%22%3E%3Ctext%20x%3D%22200%22%20y%3D%22264%22%20font-size%3D%2217%22%20letter-spacing%3D%224%22%3ENAINS%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22283%22%20font-size%3D%227%22%20letter-spacing%3D%221%22%3EEMBER%20SANTAL%3C/text%3E%3C/g%3E%3C/svg%3E" alt="Ember Santal eau de parfum bottle by NAINS PERFUME" width="400" height="440" loading="lazy"></div>
+              <div class="product-body">
+                <p class="product-type">For Him &middot; Woody</p>
+                <h3 class="product-name">Ember Santal</h3>
+                <p class="product-desc">Warm sandalwood, cardamom and soft leather.</p>
+                <div class="product-foot">
+                  <span class="product-price">Rs. 13,800</span>
+                  <button type="button" class="btn btn-ink add-to-cart" data-id="ember" data-name="Ember Santal" data-price="13800"><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-4 product-item" data-category="fresh">
+            <article class="product-card">
+              <div class="product-media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%22.5%22%20cy%3D%22.4%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23cfdde0%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%232d6178%22/%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%232d6178%22%20stop-opacity%3D%22.65%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%232d6178%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237d6130%22/%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23f1dcaa%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238f713b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22440%22%20fill%3D%22url%28%23b%29%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22382%22%20rx%3D%22125%22%20ry%3D%2212%22%20opacity%3D%22.16%22/%3E%3Crect%20x%3D%22178%22%20y%3D%22128%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2272%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cg%20fill%3D%22url%28%23l%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-opacity%3D%22.7%22%3E%3Crect%20x%3D%22110%22%20y%3D%22150%22%20width%3D%22180%22%20height%3D%22220%22%20rx%3D%2214%22/%3E%3C/g%3E%3Crect%20x%3D%22150%22%20y%3D%22232%22%20width%3D%22100%22%20height%3D%2270%22%20fill%3D%22%23fbf8f1%22/%3E%3Crect%20x%3D%22155%22%20y%3D%22237%22%20width%3D%2290%22%20height%3D%2260%22%20fill%3D%22none%22%20stroke%3D%22%23b08d4f%22/%3E%3Cg%20font-family%3D%22Arial%22%20text-anchor%3D%22middle%22%20fill%3D%22%230e231f%22%3E%3Ctext%20x%3D%22200%22%20y%3D%22264%22%20font-size%3D%2217%22%20letter-spacing%3D%224%22%3ENAINS%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22283%22%20font-size%3D%227%22%20letter-spacing%3D%221%22%3EAZURE%20MARINE%3C/text%3E%3C/g%3E%3C/svg%3E" alt="Azure Marine eau de parfum bottle by NAINS PERFUME" width="400" height="440" loading="lazy"></div>
+              <div class="product-body">
+                <p class="product-type">For Him &middot; Fresh</p>
+                <h3 class="product-name">Azure Marine</h3>
+                <p class="product-desc">Sea salt, bergamot and driftwood for bright mornings.</p>
+                <div class="product-foot">
+                  <span class="product-price">Rs. 11,200</span>
+                  <button type="button" class="btn btn-ink add-to-cart" data-id="azure" data-name="Azure Marine" data-price="11200"><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-4 product-item" data-category="fresh">
+            <article class="product-card">
+              <div class="product-media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%22.5%22%20cy%3D%22.4%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23dde0c8%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%236d7f3a%22/%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%236d7f3a%22%20stop-opacity%3D%22.65%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%236d7f3a%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237d6130%22/%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23f1dcaa%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238f713b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22440%22%20fill%3D%22url%28%23b%29%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22382%22%20rx%3D%22125%22%20ry%3D%2212%22%20opacity%3D%22.16%22/%3E%3Crect%20x%3D%22178%22%20y%3D%22108%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2252%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cg%20fill%3D%22url%28%23l%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-opacity%3D%22.7%22%3E%3Crect%20x%3D%22135%22%20y%3D%22130%22%20width%3D%22130%22%20height%3D%22245%22%20rx%3D%2230%22/%3E%3C/g%3E%3Crect%20x%3D%22150%22%20y%3D%22232%22%20width%3D%22100%22%20height%3D%2270%22%20fill%3D%22%23fbf8f1%22/%3E%3Crect%20x%3D%22155%22%20y%3D%22237%22%20width%3D%2290%22%20height%3D%2260%22%20fill%3D%22none%22%20stroke%3D%22%23b08d4f%22/%3E%3Cg%20font-family%3D%22Arial%22%20text-anchor%3D%22middle%22%20fill%3D%22%230e231f%22%3E%3Ctext%20x%3D%22200%22%20y%3D%22264%22%20font-size%3D%2217%22%20letter-spacing%3D%224%22%3ENAINS%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22283%22%20font-size%3D%227%22%20letter-spacing%3D%221%22%3EVERT%20CITRUS%3C/text%3E%3C/g%3E%3C/svg%3E" alt="Vert Citrus eau de parfum bottle by NAINS PERFUME" width="400" height="440" loading="lazy"></div>
+              <div class="product-body">
+                <p class="product-type">For Him &middot; Fresh</p>
+                <h3 class="product-name">Vert Citrus</h3>
+                <p class="product-desc">Grapefruit, green mint and clean white musk.</p>
+                <div class="product-foot">
+                  <span class="product-price">Rs. 9,800</span>
+                  <button type="button" class="btn btn-ink add-to-cart" data-id="vert" data-name="Vert Citrus" data-price="9800"><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-4 product-item" data-category="oud">
+            <article class="product-card">
+              <div class="product-media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%22.5%22%20cy%3D%22.4%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23d8c6bb%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%232a1712%22/%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%232a1712%22%20stop-opacity%3D%22.65%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%232a1712%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237d6130%22/%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23f1dcaa%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238f713b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22440%22%20fill%3D%22url%28%23b%29%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22382%22%20rx%3D%22125%22%20ry%3D%2212%22%20opacity%3D%22.16%22/%3E%3Crect%20x%3D%22178%22%20y%3D%22118%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2262%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cg%20fill%3D%22url%28%23l%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-opacity%3D%22.7%22%3E%3Cpath%20d%3D%22M115%20370V225a85%2085%200%200%201%20170%200v145z%22/%3E%3C/g%3E%3Crect%20x%3D%22150%22%20y%3D%22232%22%20width%3D%22100%22%20height%3D%2270%22%20fill%3D%22%23fbf8f1%22/%3E%3Crect%20x%3D%22155%22%20y%3D%22237%22%20width%3D%2290%22%20height%3D%2260%22%20fill%3D%22none%22%20stroke%3D%22%23b08d4f%22/%3E%3Cg%20font-family%3D%22Arial%22%20text-anchor%3D%22middle%22%20fill%3D%22%230e231f%22%3E%3Ctext%20x%3D%22200%22%20y%3D%22264%22%20font-size%3D%2217%22%20letter-spacing%3D%224%22%3ENAINS%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22283%22%20font-size%3D%227%22%20letter-spacing%3D%221%22%3EROYAL%20OUD%3C/text%3E%3C/g%3E%3C/svg%3E" alt="Royal Oud eau de parfum bottle by NAINS PERFUME" width="400" height="440" loading="lazy"></div>
+              <div class="product-body">
+                <p class="product-type">For Him &middot; Oud</p>
+                <h3 class="product-name">Royal Oud</h3>
+                <p class="product-desc">Deep oud, saffron and smoked resin.</p>
+                <div class="product-foot">
+                  <span class="product-price">Rs. 19,500</span>
+                  <button type="button" class="btn btn-ink add-to-cart" data-id="royal" data-name="Royal Oud" data-price="19500"><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-4 product-item" data-category="oud">
+            <article class="product-card">
+              <div class="product-media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%22.5%22%20cy%3D%22.4%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23e3cdb8%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%235a2a14%22/%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%235a2a14%22%20stop-opacity%3D%22.65%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%235a2a14%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237d6130%22/%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23f1dcaa%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238f713b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22440%22%20fill%3D%22url%28%23b%29%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22382%22%20rx%3D%22125%22%20ry%3D%2212%22%20opacity%3D%22.16%22/%3E%3Crect%20x%3D%22178%22%20y%3D%22132%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2276%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cg%20fill%3D%22url%28%23l%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-opacity%3D%22.7%22%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22262%22%20r%3D%22112%22/%3E%3C/g%3E%3Crect%20x%3D%22150%22%20y%3D%22232%22%20width%3D%22100%22%20height%3D%2270%22%20fill%3D%22%23fbf8f1%22/%3E%3Crect%20x%3D%22155%22%20y%3D%22237%22%20width%3D%2290%22%20height%3D%2260%22%20fill%3D%22none%22%20stroke%3D%22%23b08d4f%22/%3E%3Cg%20font-family%3D%22Arial%22%20text-anchor%3D%22middle%22%20fill%3D%22%230e231f%22%3E%3Ctext%20x%3D%22200%22%20y%3D%22264%22%20font-size%3D%2217%22%20letter-spacing%3D%224%22%3ENAINS%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22283%22%20font-size%3D%227%22%20letter-spacing%3D%221%22%3ESULTAN%20RESERVE%3C/text%3E%3C/g%3E%3C/svg%3E" alt="Sultan Reserve eau de parfum bottle by NAINS PERFUME" width="400" height="440" loading="lazy"></div>
+              <div class="product-body">
+                <p class="product-type">For Him &middot; Oud</p>
+                <h3 class="product-name">Sultan Reserve</h3>
+                <p class="product-desc">Aged oud, tobacco leaf and dark vanilla.</p>
+                <div class="product-foot">
+                  <span class="product-price">Rs. 21,000</span>
+                  <button type="button" class="btn btn-ink add-to-cart" data-id="sultan" data-name="Sultan Reserve" data-price="21000"><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="women" class="section section-tint">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker">Collection</p>
+          <h2>Women's Collection</h2>
+          <p>Luminous florals, warm orientals and airy freshness.</p>
+        </header>
+        <div class="filter-bar" role="group" aria-label="Women's Collection categories">
+          <button type="button" class="filter-btn active" data-target="women" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-target="women" data-filter="floral" aria-pressed="false">Floral</button>
+          <button type="button" class="filter-btn" data-target="women" data-filter="oriental" aria-pressed="false">Oriental</button>
+          <button type="button" class="filter-btn" data-target="women" data-filter="fresh" aria-pressed="false">Fresh</button>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 col-sm-6 col-lg-4 product-item" data-category="floral">
+            <article class="product-card">
+              <div class="product-media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%22.5%22%20cy%3D%22.4%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f0d9d9%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23b4546a%22/%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%23b4546a%22%20stop-opacity%3D%22.65%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23b4546a%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237d6130%22/%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23f1dcaa%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238f713b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22440%22%20fill%3D%22url%28%23b%29%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22382%22%20rx%3D%22125%22%20ry%3D%2212%22%20opacity%3D%22.16%22/%3E%3Crect%20x%3D%22178%22%20y%3D%22132%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2276%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cg%20fill%3D%22url%28%23l%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-opacity%3D%22.7%22%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22262%22%20r%3D%22112%22/%3E%3C/g%3E%3Crect%20x%3D%22150%22%20y%3D%22232%22%20width%3D%22100%22%20height%3D%2270%22%20fill%3D%22%23fbf8f1%22/%3E%3Crect%20x%3D%22155%22%20y%3D%22237%22%20width%3D%2290%22%20height%3D%2260%22%20fill%3D%22none%22%20stroke%3D%22%23b08d4f%22/%3E%3Cg%20font-family%3D%22Arial%22%20text-anchor%3D%22middle%22%20fill%3D%22%230e231f%22%3E%3Ctext%20x%3D%22200%22%20y%3D%22264%22%20font-size%3D%2217%22%20letter-spacing%3D%224%22%3ENAINS%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22283%22%20font-size%3D%227%22%20letter-spacing%3D%221%22%3EROSE%20ABSOLUE%3C/text%3E%3C/g%3E%3C/svg%3E" alt="Rose Absolue eau de parfum bottle by NAINS PERFUME" width="400" height="440" loading="lazy"></div>
+              <div class="product-body">
+                <p class="product-type">For Her &middot; Floral</p>
+                <h3 class="product-name">Rose Absolue</h3>
+                <p class="product-desc">Damask rose, peony and velvet musk.</p>
+                <div class="product-foot">
+                  <span class="product-price">Rs. 13,500</span>
+                  <button type="button" class="btn btn-ink add-to-cart" data-id="rose" data-name="Rose Absolue" data-price="13500"><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-4 product-item" data-category="floral">
+            <article class="product-card">
+              <div class="product-media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%22.5%22%20cy%3D%22.4%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f1e6cc%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23c9a24c%22/%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%23c9a24c%22%20stop-opacity%3D%22.65%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9a24c%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237d6130%22/%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23f1dcaa%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238f713b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22440%22%20fill%3D%22url%28%23b%29%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22382%22%20rx%3D%22125%22%20ry%3D%2212%22%20opacity%3D%22.16%22/%3E%3Crect%20x%3D%22178%22%20y%3D%22118%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2262%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cg%20fill%3D%22url%28%23l%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-opacity%3D%22.7%22%3E%3Cpath%20d%3D%22M115%20370V225a85%2085%200%200%201%20170%200v145z%22/%3E%3C/g%3E%3Crect%20x%3D%22150%22%20y%3D%22232%22%20width%3D%22100%22%20height%3D%2270%22%20fill%3D%22%23fbf8f1%22/%3E%3Crect%20x%3D%22155%22%20y%3D%22237%22%20width%3D%2290%22%20height%3D%2260%22%20fill%3D%22none%22%20stroke%3D%22%23b08d4f%22/%3E%3Cg%20font-family%3D%22Arial%22%20text-anchor%3D%22middle%22%20fill%3D%22%230e231f%22%3E%3Ctext%20x%3D%22200%22%20y%3D%22264%22%20font-size%3D%2217%22%20letter-spacing%3D%224%22%3ENAINS%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22283%22%20font-size%3D%227%22%20letter-spacing%3D%221%22%3EJASMINE%20VEIL%3C/text%3E%3C/g%3E%3C/svg%3E" alt="Jasmine Veil eau de parfum bottle by NAINS PERFUME" width="400" height="440" loading="lazy"></div>
+              <div class="product-body">
+                <p class="product-type">For Her &middot; Floral</p>
+                <h3 class="product-name">Jasmine Veil</h3>
+                <p class="product-desc">Night jasmine, orange blossom and soft woods.</p>
+                <div class="product-foot">
+                  <span class="product-price">Rs. 12,600</span>
+                  <button type="button" class="btn btn-ink add-to-cart" data-id="jasmine" data-name="Jasmine Veil" data-price="12600"><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-4 product-item" data-category="oriental">
+            <article class="product-card">
+              <div class="product-media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%22.5%22%20cy%3D%22.4%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23efd8c0%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%239c4f1d%22/%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%239c4f1d%22%20stop-opacity%3D%22.65%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%239c4f1d%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237d6130%22/%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23f1dcaa%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238f713b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22440%22%20fill%3D%22url%28%23b%29%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22382%22%20rx%3D%22125%22%20ry%3D%2212%22%20opacity%3D%22.16%22/%3E%3Crect%20x%3D%22178%22%20y%3D%22128%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2272%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cg%20fill%3D%22url%28%23l%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-opacity%3D%22.7%22%3E%3Crect%20x%3D%22110%22%20y%3D%22150%22%20width%3D%22180%22%20height%3D%22220%22%20rx%3D%2214%22/%3E%3C/g%3E%3Crect%20x%3D%22150%22%20y%3D%22232%22%20width%3D%22100%22%20height%3D%2270%22%20fill%3D%22%23fbf8f1%22/%3E%3Crect%20x%3D%22155%22%20y%3D%22237%22%20width%3D%2290%22%20height%3D%2260%22%20fill%3D%22none%22%20stroke%3D%22%23b08d4f%22/%3E%3Cg%20font-family%3D%22Arial%22%20text-anchor%3D%22middle%22%20fill%3D%22%230e231f%22%3E%3Ctext%20x%3D%22200%22%20y%3D%22264%22%20font-size%3D%2217%22%20letter-spacing%3D%224%22%3ENAINS%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22283%22%20font-size%3D%227%22%20letter-spacing%3D%221%22%3EAMBER%20SOIR%3C/text%3E%3C/g%3E%3C/svg%3E" alt="Amber Soir eau de parfum bottle by NAINS PERFUME" width="400" height="440" loading="lazy"></div>
+              <div class="product-body">
+                <p class="product-type">For Her &middot; Oriental</p>
+                <h3 class="product-name">Amber Soir</h3>
+                <p class="product-desc">Golden amber, plum and Madagascar vanilla.</p>
+                <div class="product-foot">
+                  <span class="product-price">Rs. 15,800</span>
+                  <button type="button" class="btn btn-ink add-to-cart" data-id="amber" data-name="Amber Soir" data-price="15800"><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-4 product-item" data-category="oriental">
+            <article class="product-card">
+              <div class="product-media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%22.5%22%20cy%3D%22.4%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23e2d2e0%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%235b2a55%22/%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%235b2a55%22%20stop-opacity%3D%22.65%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%235b2a55%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237d6130%22/%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23f1dcaa%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238f713b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22440%22%20fill%3D%22url%28%23b%29%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22382%22%20rx%3D%22125%22%20ry%3D%2212%22%20opacity%3D%22.16%22/%3E%3Crect%20x%3D%22178%22%20y%3D%22108%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2252%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cg%20fill%3D%22url%28%23l%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-opacity%3D%22.7%22%3E%3Crect%20x%3D%22135%22%20y%3D%22130%22%20width%3D%22130%22%20height%3D%22245%22%20rx%3D%2230%22/%3E%3C/g%3E%3Crect%20x%3D%22150%22%20y%3D%22232%22%20width%3D%22100%22%20height%3D%2270%22%20fill%3D%22%23fbf8f1%22/%3E%3Crect%20x%3D%22155%22%20y%3D%22237%22%20width%3D%2290%22%20height%3D%2260%22%20fill%3D%22none%22%20stroke%3D%22%23b08d4f%22/%3E%3Cg%20font-family%3D%22Arial%22%20text-anchor%3D%22middle%22%20fill%3D%22%230e231f%22%3E%3Ctext%20x%3D%22200%22%20y%3D%22264%22%20font-size%3D%2217%22%20letter-spacing%3D%224%22%3ENAINS%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22283%22%20font-size%3D%227%22%20letter-spacing%3D%221%22%3EVELOURS%20ORCHID%3C/text%3E%3C/g%3E%3C/svg%3E" alt="Velours Orchid eau de parfum bottle by NAINS PERFUME" width="400" height="440" loading="lazy"></div>
+              <div class="product-body">
+                <p class="product-type">For Her &middot; Oriental</p>
+                <h3 class="product-name">Velours Orchid</h3>
+                <p class="product-desc">Black orchid, tonka bean and patchouli.</p>
+                <div class="product-foot">
+                  <span class="product-price">Rs. 16,400</span>
+                  <button type="button" class="btn btn-ink add-to-cart" data-id="velours" data-name="Velours Orchid" data-price="16400"><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-4 product-item" data-category="fresh">
+            <article class="product-card">
+              <div class="product-media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%22.5%22%20cy%3D%22.4%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23e9ead0%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23a9a95a%22/%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%23a9a95a%22%20stop-opacity%3D%22.65%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23a9a95a%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237d6130%22/%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23f1dcaa%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238f713b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22440%22%20fill%3D%22url%28%23b%29%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22382%22%20rx%3D%22125%22%20ry%3D%2212%22%20opacity%3D%22.16%22/%3E%3Crect%20x%3D%22178%22%20y%3D%22132%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2276%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cg%20fill%3D%22url%28%23l%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-opacity%3D%22.7%22%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22262%22%20r%3D%22112%22/%3E%3C/g%3E%3Crect%20x%3D%22150%22%20y%3D%22232%22%20width%3D%22100%22%20height%3D%2270%22%20fill%3D%22%23fbf8f1%22/%3E%3Crect%20x%3D%22155%22%20y%3D%22237%22%20width%3D%2290%22%20height%3D%2260%22%20fill%3D%22none%22%20stroke%3D%22%23b08d4f%22/%3E%3Cg%20font-family%3D%22Arial%22%20text-anchor%3D%22middle%22%20fill%3D%22%230e231f%22%3E%3Ctext%20x%3D%22200%22%20y%3D%22264%22%20font-size%3D%2217%22%20letter-spacing%3D%224%22%3ENAINS%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22283%22%20font-size%3D%227%22%20letter-spacing%3D%221%22%3EPEAR%20BLOSSOM%3C/text%3E%3C/g%3E%3C/svg%3E" alt="Pear Blossom eau de parfum bottle by NAINS PERFUME" width="400" height="440" loading="lazy"></div>
+              <div class="product-body">
+                <p class="product-type">For Her &middot; Fresh</p>
+                <h3 class="product-name">Pear Blossom</h3>
+                <p class="product-desc">Juicy pear, freesia and sheer white musk.</p>
+                <div class="product-foot">
+                  <span class="product-price">Rs. 10,400</span>
+                  <button type="button" class="btn btn-ink add-to-cart" data-id="pear" data-name="Pear Blossom" data-price="10400"><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-4 product-item" data-category="fresh">
+            <article class="product-card">
+              <div class="product-media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%22.5%22%20cy%3D%22.4%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23d6e7e8%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%235b95a0%22/%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%235b95a0%22%20stop-opacity%3D%22.65%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%235b95a0%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237d6130%22/%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23f1dcaa%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238f713b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22440%22%20fill%3D%22url%28%23b%29%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22382%22%20rx%3D%22125%22%20ry%3D%2212%22%20opacity%3D%22.16%22/%3E%3Crect%20x%3D%22178%22%20y%3D%22118%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2262%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cg%20fill%3D%22url%28%23l%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-opacity%3D%22.7%22%3E%3Cpath%20d%3D%22M115%20370V225a85%2085%200%200%201%20170%200v145z%22/%3E%3C/g%3E%3Crect%20x%3D%22150%22%20y%3D%22232%22%20width%3D%22100%22%20height%3D%2270%22%20fill%3D%22%23fbf8f1%22/%3E%3Crect%20x%3D%22155%22%20y%3D%22237%22%20width%3D%2290%22%20height%3D%2260%22%20fill%3D%22none%22%20stroke%3D%22%23b08d4f%22/%3E%3Cg%20font-family%3D%22Arial%22%20text-anchor%3D%22middle%22%20fill%3D%22%230e231f%22%3E%3Ctext%20x%3D%22200%22%20y%3D%22264%22%20font-size%3D%2217%22%20letter-spacing%3D%224%22%3ENAINS%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22283%22%20font-size%3D%227%22%20letter-spacing%3D%221%22%3EAQUA%20LUMIERE%3C/text%3E%3C/g%3E%3C/svg%3E" alt="Aqua Lumiere eau de parfum bottle by NAINS PERFUME" width="400" height="440" loading="lazy"></div>
+              <div class="product-body">
+                <p class="product-type">For Her &middot; Fresh</p>
+                <h3 class="product-name">Aqua Lumiere</h3>
+                <p class="product-desc">Lotus, mandarin and airy cedar.</p>
+                <div class="product-foot">
+                  <span class="product-price">Rs. 10,900</span>
+                  <button type="button" class="btn btn-ink add-to-cart" data-id="aqua" data-name="Aqua Lumiere" data-price="10900"><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="new-arrivals" class="section">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker">Just Landed</p>
+          <h2>New Arrivals</h2>
+          <p>Fresh additions to the NAINS wardrobe.</p>
+        </header>
+        <div class="row g-4">
+          <div class="col-12 col-sm-6 col-lg-3 product-item" data-category="new">
+            <article class="product-card">
+              <div class="product-media"><span class="product-badge">New</span><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%22.5%22%20cy%3D%22.4%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23dbd9ea%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%234b4a7a%22/%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%234b4a7a%22%20stop-opacity%3D%22.65%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%234b4a7a%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237d6130%22/%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23f1dcaa%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238f713b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22440%22%20fill%3D%22url%28%23b%29%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22382%22%20rx%3D%22125%22%20ry%3D%2212%22%20opacity%3D%22.16%22/%3E%3Crect%20x%3D%22178%22%20y%3D%22108%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2252%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cg%20fill%3D%22url%28%23l%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-opacity%3D%22.7%22%3E%3Crect%20x%3D%22135%22%20y%3D%22130%22%20width%3D%22130%22%20height%3D%22245%22%20rx%3D%2230%22/%3E%3C/g%3E%3Crect%20x%3D%22150%22%20y%3D%22232%22%20width%3D%22100%22%20height%3D%2270%22%20fill%3D%22%23fbf8f1%22/%3E%3Crect%20x%3D%22155%22%20y%3D%22237%22%20width%3D%2290%22%20height%3D%2260%22%20fill%3D%22none%22%20stroke%3D%22%23b08d4f%22/%3E%3Cg%20font-family%3D%22Arial%22%20text-anchor%3D%22middle%22%20fill%3D%22%230e231f%22%3E%3Ctext%20x%3D%22200%22%20y%3D%22264%22%20font-size%3D%2217%22%20letter-spacing%3D%224%22%3ENAINS%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22283%22%20font-size%3D%227%22%20letter-spacing%3D%221%22%3EIRIS%20MINUIT%3C/text%3E%3C/g%3E%3C/svg%3E" alt="Iris Minuit eau de parfum bottle by NAINS PERFUME" width="400" height="440" loading="lazy"></div>
+              <div class="product-body">
+                <p class="product-type">Unisex</p>
+                <h3 class="product-name">Iris Minuit</h3>
+                <p class="product-desc">Powdery iris, violet leaf and suede.</p>
+                <div class="product-foot">
+                  <span class="product-price">Rs. 14,900</span>
+                  <button type="button" class="btn btn-ink add-to-cart" data-id="iris" data-name="Iris Minuit" data-price="14900"><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 product-item" data-category="new">
+            <article class="product-card">
+              <div class="product-media"><span class="product-badge">New</span><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%22.5%22%20cy%3D%22.4%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f4e3c8%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23d08a2e%22/%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%23d08a2e%22%20stop-opacity%3D%22.65%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23d08a2e%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237d6130%22/%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23f1dcaa%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238f713b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22440%22%20fill%3D%22url%28%23b%29%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22382%22%20rx%3D%22125%22%20ry%3D%2212%22%20opacity%3D%22.16%22/%3E%3Crect%20x%3D%22178%22%20y%3D%22128%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2272%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cg%20fill%3D%22url%28%23l%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-opacity%3D%22.7%22%3E%3Crect%20x%3D%22110%22%20y%3D%22150%22%20width%3D%22180%22%20height%3D%22220%22%20rx%3D%2214%22/%3E%3C/g%3E%3Crect%20x%3D%22150%22%20y%3D%22232%22%20width%3D%22100%22%20height%3D%2270%22%20fill%3D%22%23fbf8f1%22/%3E%3Crect%20x%3D%22155%22%20y%3D%22237%22%20width%3D%2290%22%20height%3D%2260%22%20fill%3D%22none%22%20stroke%3D%22%23b08d4f%22/%3E%3Cg%20font-family%3D%22Arial%22%20text-anchor%3D%22middle%22%20fill%3D%22%230e231f%22%3E%3Ctext%20x%3D%22200%22%20y%3D%22264%22%20font-size%3D%2217%22%20letter-spacing%3D%224%22%3ENAINS%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22283%22%20font-size%3D%227%22%20letter-spacing%3D%221%22%3ENEROLI%20COAST%3C/text%3E%3C/g%3E%3C/svg%3E" alt="Neroli Coast eau de parfum bottle by NAINS PERFUME" width="400" height="440" loading="lazy"></div>
+              <div class="product-body">
+                <p class="product-type">Unisex</p>
+                <h3 class="product-name">Neroli Coast</h3>
+                <p class="product-desc">Neroli, lemon zest and sun-warmed musk.</p>
+                <div class="product-foot">
+                  <span class="product-price">Rs. 11,800</span>
+                  <button type="button" class="btn btn-ink add-to-cart" data-id="neroli" data-name="Neroli Coast" data-price="11800"><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 product-item" data-category="new">
+            <article class="product-card">
+              <div class="product-media"><span class="product-badge">New</span><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%22.5%22%20cy%3D%22.4%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23e6d3c2%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%236e3f22%22/%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%236e3f22%22%20stop-opacity%3D%22.65%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%236e3f22%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237d6130%22/%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23f1dcaa%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238f713b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22440%22%20fill%3D%22url%28%23b%29%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22382%22%20rx%3D%22125%22%20ry%3D%2212%22%20opacity%3D%22.16%22/%3E%3Crect%20x%3D%22178%22%20y%3D%22118%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2262%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cg%20fill%3D%22url%28%23l%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-opacity%3D%22.7%22%3E%3Cpath%20d%3D%22M115%20370V225a85%2085%200%200%201%20170%200v145z%22/%3E%3C/g%3E%3Crect%20x%3D%22150%22%20y%3D%22232%22%20width%3D%22100%22%20height%3D%2270%22%20fill%3D%22%23fbf8f1%22/%3E%3Crect%20x%3D%22155%22%20y%3D%22237%22%20width%3D%2290%22%20height%3D%2260%22%20fill%3D%22none%22%20stroke%3D%22%23b08d4f%22/%3E%3Cg%20font-family%3D%22Arial%22%20text-anchor%3D%22middle%22%20fill%3D%22%230e231f%22%3E%3Ctext%20x%3D%22200%22%20y%3D%22264%22%20font-size%3D%2217%22%20letter-spacing%3D%224%22%3ENAINS%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22283%22%20font-size%3D%227%22%20letter-spacing%3D%221%22%3EVANILLE%20FUMEE%3C/text%3E%3C/g%3E%3C/svg%3E" alt="Vanille Fumee eau de parfum bottle by NAINS PERFUME" width="400" height="440" loading="lazy"></div>
+              <div class="product-body">
+                <p class="product-type">Unisex</p>
+                <h3 class="product-name">Vanille Fumee</h3>
+                <p class="product-desc">Smoked vanilla, benzoin and cinnamon.</p>
+                <div class="product-foot">
+                  <span class="product-price">Rs. 15,200</span>
+                  <button type="button" class="btn btn-ink add-to-cart" data-id="vanille" data-name="Vanille Fumee" data-price="15200"><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 product-item" data-category="new">
+            <article class="product-card">
+              <div class="product-media"><span class="product-badge">New</span><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%22.5%22%20cy%3D%22.4%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23d5e4d8%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%234f7a5c%22/%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%234f7a5c%22%20stop-opacity%3D%22.65%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%234f7a5c%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237d6130%22/%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23f1dcaa%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238f713b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22440%22%20fill%3D%22url%28%23b%29%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22382%22%20rx%3D%22125%22%20ry%3D%2212%22%20opacity%3D%22.16%22/%3E%3Crect%20x%3D%22178%22%20y%3D%22132%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2276%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cg%20fill%3D%22url%28%23l%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-opacity%3D%22.7%22%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22262%22%20r%3D%22112%22/%3E%3C/g%3E%3Crect%20x%3D%22150%22%20y%3D%22232%22%20width%3D%22100%22%20height%3D%2270%22%20fill%3D%22%23fbf8f1%22/%3E%3Crect%20x%3D%22155%22%20y%3D%22237%22%20width%3D%2290%22%20height%3D%2260%22%20fill%3D%22none%22%20stroke%3D%22%23b08d4f%22/%3E%3Cg%20font-family%3D%22Arial%22%20text-anchor%3D%22middle%22%20fill%3D%22%230e231f%22%3E%3Ctext%20x%3D%22200%22%20y%3D%22264%22%20font-size%3D%2217%22%20letter-spacing%3D%224%22%3ENAINS%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22283%22%20font-size%3D%227%22%20letter-spacing%3D%221%22%3ETHE%20VERT%3C/text%3E%3C/g%3E%3C/svg%3E" alt="The Vert eau de parfum bottle by NAINS PERFUME" width="400" height="440" loading="lazy"></div>
+              <div class="product-body">
+                <p class="product-type">Unisex</p>
+                <h3 class="product-name">The Vert</h3>
+                <p class="product-desc">Green tea, yuzu and white cedar.</p>
+                <div class="product-foot">
+                  <span class="product-price">Rs. 12,400</span>
+                  <button type="button" class="btn btn-ink add-to-cart" data-id="the" data-name="The Vert" data-price="12400"><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" class="section section-dark">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker">The Difference</p>
+          <h2>Why Choose NAINS PERFUME</h2>
+          <p>Luxury is in the details.</p>
+        </header>
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3">
+            <article class="why-card">
+              <i class="bi bi-droplet-half" aria-hidden="true"></i>
+              <h3>Rich Concentration</h3>
+              <p>Eau de parfum blends composed to stay close and linger.</p>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <article class="why-card">
+              <i class="bi bi-flower1" aria-hidden="true"></i>
+              <h3>Considered Ingredients</h3>
+              <p>Notes chosen for balance, depth and character.</p>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <article class="why-card">
+              <i class="bi bi-gift" aria-hidden="true"></i>
+              <h3>Gift-Ready Packaging</h3>
+              <p>Every bottle arrives presented in a signature box.</p>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <article class="why-card">
+              <i class="bi bi-shield-check" aria-hidden="true"></i>
+              <h3>Customer Care</h3>
+              <p>Friendly help choosing, ordering and after delivery.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-5">
+            <img class="about-image" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%22.5%22%20cy%3D%22.4%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23e9ddc4%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23a67c35%22/%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%23a67c35%22%20stop-opacity%3D%22.65%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23a67c35%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237d6130%22/%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23f1dcaa%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238f713b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22440%22%20fill%3D%22url%28%23b%29%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22382%22%20rx%3D%22125%22%20ry%3D%2212%22%20opacity%3D%22.16%22/%3E%3Crect%20x%3D%22178%22%20y%3D%22118%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2262%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cg%20fill%3D%22url%28%23l%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-opacity%3D%22.7%22%3E%3Cpath%20d%3D%22M115%20370V225a85%2085%200%200%201%20170%200v145z%22/%3E%3C/g%3E%3Crect%20x%3D%22150%22%20y%3D%22232%22%20width%3D%22100%22%20height%3D%2270%22%20fill%3D%22%23fbf8f1%22/%3E%3Crect%20x%3D%22155%22%20y%3D%22237%22%20width%3D%2290%22%20height%3D%2260%22%20fill%3D%22none%22%20stroke%3D%22%23b08d4f%22/%3E%3Cg%20font-family%3D%22Arial%22%20text-anchor%3D%22middle%22%20fill%3D%22%230e231f%22%3E%3Ctext%20x%3D%22200%22%20y%3D%22264%22%20font-size%3D%2217%22%20letter-spacing%3D%224%22%3ENAINS%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22283%22%20font-size%3D%227%22%20letter-spacing%3D%221%22%3ESIGNATURE%3C/text%3E%3C/g%3E%3C/svg%3E" alt="Arched NAINS PERFUME signature bottle with a golden cap" width="400" height="440" loading="lazy">
+          </div>
+          <div class="col-lg-7">
+            <p class="kicker">About Us</p>
+            <h2>Fragrance as a personal signature</h2>
+            <p>NAINS PERFUME is a unisex fragrance house built on one idea: a scent should feel like part of who you are. Our collections move from deep oud and warm woods to soft florals and clean, bright accords.</p>
+            <p>Each composition is developed with attention to balance and character, then presented in packaging worthy of a gift. The experience should feel considered from the first click to the first spray.</p>
+            <p>Your satisfaction guides us. If you need help finding the right fragrance or have a question about an order, our team is ready to assist.</p>
+            <a href="#shop" class="btn btn-ink">Explore the Collection</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section section-tint">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker">Testimonials</p>
+          <h2>Customer Reviews</h2>
+          <p>Demonstration content: these are sample reviews, not real customer feedback.</p>
+        </header>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <figure class="review-card">
+              <div class="stars" role="img" aria-label="5 out of 5 stars"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i></div>
+              <blockquote><p>Rose Absolue feels soft and elegant. I wore it to a wedding and received compliments all evening.</p></blockquote>
+              <figcaption><strong>Ayesha K.</strong><span>Sample testimonial</span></figcaption>
+            </figure>
+          </div>
+          <div class="col-md-4">
+            <figure class="review-card">
+              <div class="stars" role="img" aria-label="5 out of 5 stars"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i></div>
+              <blockquote><p>Royal Oud is rich without being heavy. The bottle looks beautiful on my dresser.</p></blockquote>
+              <figcaption><strong>Hamza R.</strong><span>Sample testimonial</span></figcaption>
+            </figure>
+          </div>
+          <div class="col-md-4">
+            <figure class="review-card">
+              <div class="stars" role="img" aria-label="4 out of 5 stars"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star" aria-hidden="true"></i></div>
+              <blockquote><p>Nains Signature is my everyday scent now. I only wish there were a travel size.</p></blockquote>
+              <figcaption><strong>Sara M.</strong><span>Sample testimonial</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="newsletter" class="section section-dark newsletter">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker">Private List</p>
+          <h2>Join Our Newsletter</h2>
+          <p>Be first to hear about new fragrances and offers.</p>
+        </header>
+        <form id="newsletterForm" class="newsletter-form">
+          <label for="newsEmail" class="visually-hidden">Email address</label>
+          <input type="email" id="newsEmail" class="form-control" placeholder="Your email address" autocomplete="email" required>
+          <button type="submit" class="btn btn-gold">Subscribe</button>
+        </form>
+        <p id="newsletterMessage" class="form-message" role="status"></p>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker">Get in Touch</p>
+          <h2>Contact Us</h2>
+          <p>We would be pleased to help.</p>
+        </header>
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <address class="contact-card">
+              <p><i class="bi bi-geo-alt" aria-hidden="true"></i> Your Boutique Address, Karachi, Pakistan</p>
+              <p><i class="bi bi-telephone" aria-hidden="true"></i> <a href="tel:+920000000000">+92 000 0000000</a></p>
+              <p><i class="bi bi-envelope" aria-hidden="true"></i> <a href="mailto:care@nainsperfume.example">care@nainsperfume.example</a></p>
+              <p><i class="bi bi-clock" aria-hidden="true"></i> Monday to Saturday, 11am to 8pm</p>
+            </address>
+          </div>
+          <div class="col-lg-7">
+            <form id="contactForm" class="contact-card">
+              <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label" for="contactName">Name</label>
+                <input type="text" class="form-control" id="contactName" name="contactName" autocomplete="name" required >
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="contactEmail">Email</label>
+                <input type="email" class="form-control" id="contactEmail" name="contactEmail" autocomplete="email" required >
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="contactText">Message</label>
+                <textarea class="form-control" id="contactText" rows="4" required></textarea>
+              </div>
+              <div class="col-12"><button type="submit" class="btn btn-ink">Send Message</button></div>
+              </div>
+              <p id="contactMessage" class="form-message" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer brand-surface">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6">
+          <a class="navbar-brand" href="#home">NAINS <span>PERFUME</span></a>
+          <p>The Art of Luxury Fragrance.</p>
+          <div class="social">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+            <a href="https://wa.me/" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+        <nav class="col-lg-2 col-md-6" aria-label="Quick links">
+          <h2>Quick Links</h2>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="col-lg-2 col-md-4">
+          <h2>Men's Collection</h2>
+          <ul>
+            <li><a class="category-link" href="#men" data-target="men" data-filter="all">All Men's Fragrances</a></li>
+            <li><a class="category-link" href="#men" data-target="men" data-filter="woody">Woody</a></li>
+            <li><a class="category-link" href="#men" data-target="men" data-filter="fresh">Fresh</a></li>
+            <li><a class="category-link" href="#men" data-target="men" data-filter="oud">Oud</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-4">
+          <h2>Women's Collection</h2>
+          <ul>
+            <li><a class="category-link" href="#women" data-target="women" data-filter="all">All Women's Fragrances</a></li>
+            <li><a class="category-link" href="#women" data-target="women" data-filter="floral">Floral</a></li>
+            <li><a class="category-link" href="#women" data-target="women" data-filter="oriental">Oriental</a></li>
+            <li><a class="category-link" href="#women" data-target="women" data-filter="fresh">Fresh</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-4">
+          <h2>Contact</h2>
+          <ul>
+            <li>Karachi, Pakistan</li>
+            <li><a href="tel:+920000000000">+92 000 0000000</a></li>
+            <li><a href="mailto:care@nainsperfume.example">care@nainsperfume.example</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">&copy; <span id="year">2026</span> NAINS PERFUME. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <aside class="offcanvas offcanvas-end cart-panel" tabindex="-1" id="cartPanel" aria-labelledby="cartTitle">
+    <div class="offcanvas-header brand-surface">
+      <h2 class="offcanvas-title" id="cartTitle">Your Shopping Bag</h2>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <p id="cartEmpty" class="cart-empty"><i class="bi bi-bag" aria-hidden="true"></i>Your bag is empty.</p>
+      <p id="orderMessage" class="form-message" role="status"></p>
+      <ul id="cartItems" class="cart-items"></ul>
+      <div id="cartFooter" hidden>
+        <dl class="cart-summary">
+          <div><dt>Items</dt><dd id="summaryItems">0</dd></div>
+          <div><dt>Subtotal</dt><dd id="summarySubtotal">Rs. 0</dd></div>
+          <div><dt>Delivery</dt><dd>Complimentary</dd></div>
+          <div class="summary-total"><dt>Total</dt><dd id="summaryTotal">Rs. 0</dd></div>
+        </dl>
+        <form id="checkoutForm">
+          <h3>Customer Details</h3>
+          <div class="row g-2">
+              <div class="col-12">
+                <label class="form-label" for="customerName">Full name</label>
+                <input type="text" class="form-control" id="customerName" name="customerName" autocomplete="name" required maxlength="60">
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="customerEmail">Email</label>
+                <input type="email" class="form-control" id="customerEmail" name="customerEmail" autocomplete="email" required maxlength="60">
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="customerPhone">Phone</label>
+                <input type="tel" class="form-control" id="customerPhone" name="customerPhone" autocomplete="tel" required maxlength="20" pattern="[0-9+ \-]{7,20}">
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="customerAddress">Delivery address</label>
+                <input type="text" class="form-control" id="customerAddress" name="customerAddress" autocomplete="street-address" required maxlength="120">
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="customerCity">City</label>
+                <input type="text" class="form-control" id="customerCity" name="customerCity" autocomplete="address-level2" required maxlength="40">
+              </div>
+          </div>
+          <button type="submit" class="btn btn-gold w-100 mt-3"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> Checkout &amp; Generate Invoice</button>
+        </form>
+      </div>
+    </div>
+  </aside>
+
+  <div class="toast-container position-fixed bottom-0 start-0 p-3">
+    <div id="cartToast" class="toast brand-surface" role="status" aria-live="polite" aria-atomic="true">
+      <div class="toast-body" id="toastText"></div>
+    </div>
+  </div>
+</body>
+</html>
